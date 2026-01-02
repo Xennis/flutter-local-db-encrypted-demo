@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          # see https://drift.simonbinder.eu/dart_api/tables/#datetime-options
+          store_date_time_values_as_text: true
+          # see https://drift.simonbinder.eu/migrations/
+          databases:
+            default: lib/db/database.dart

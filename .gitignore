@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Generated Drift files
+lib/**/database.g.dart
+lib/**/database.steps.dart
